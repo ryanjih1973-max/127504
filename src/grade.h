@@ -2,7 +2,7 @@
 #define GRADE_H
 
 /* ★ 請改成你的學號與姓名(會顯示在網頁上) */
-#define AUTHOR "學號 000000000 王小明"
+#define AUTHOR "學號 127504 季振忠"
 
 #define MAX_N 100
 
